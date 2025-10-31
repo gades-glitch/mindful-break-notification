@@ -1,0 +1,19 @@
+{
+    "test_cases": [
+        {
+            "scenario": "Single Break Trigger",
+            "input": "Run Break Agent once",
+            "expected_output": "One log entry created in break_log.json and shown in Streamlit"
+        },
+        {
+            "scenario": "Multiple Breaks",
+            "input": "Run Break Agent three times",
+            "expected_output": "Only last break shown, all stored in JSON"
+        },
+        {
+            "scenario": "File Persistence",
+            "input": "Restart app after breaks logged",
+            "expected_output": "Existing JSON log preserved, only latest displayed"
+        }
+    ]
+}
